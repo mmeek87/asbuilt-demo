@@ -1,0 +1,6 @@
+{
+  "intent": "Shoppers can open their cart and see what's in it.",
+  "criteria": [
+    { "id": "heading", "kind": "heading", "value": "Your cart", "expected": "The cart page opens with its heading." }
+  ]
+}
