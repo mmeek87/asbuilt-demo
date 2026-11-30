@@ -14,6 +14,7 @@ on:
 permissions:
   contents: write       # publish the preview to the gh-pages branch
   pull-requests: write  # post the AsBuilt comment
+  actions: read         # AsBuilt remembers what worked on main
 
 concurrency:
   group: pages-${{ github.ref }}
@@ -63,6 +64,6 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - uses: mmeek87/AsBuilt@v1
+      - uses: mmeek87/AsBuilt@planned-features
         with:
           url: ${{ needs.preview.outputs.url }}
