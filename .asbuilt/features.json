@@ -15,8 +15,9 @@
       "name": "Show a pickup code",
       "who": "Families",
       "where": "/pickup",
-      "phase": "now",
-      "promise": "Families see a code to collect their barrel at the depot."
+      "phase": "later",
+      "promise": "Families see a code to collect their barrel at the depot.",
+      "why": "After the depot pilot"
     },
     {
       "id": "private",

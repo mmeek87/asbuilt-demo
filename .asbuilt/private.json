@@ -6,7 +6,7 @@
     {
       "id": "nothing-shown",
       "kind": "text",
-      "value": "In transit",
+      "value": "EB-",
       "match": "contains",
       "occurrence": "none",
       "expected": "Before a tracking number is entered, no barrel's status is shown."
