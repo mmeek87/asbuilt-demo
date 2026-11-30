@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track my barrel · Barrel Buddy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+<h1>Track my barrel</h1>
+<label for="number">Tracking number</label>
+<input id="number" type="text" autocomplete="off">
+<button type="button" id="go">Track</button>
+<p id="status" role="status"></p>
+<script>
+document.getElementById('go').addEventListener('click', () => {
+  const n = document.getElementById('number').value.trim().toUpperCase();
+  document.getElementById('status').textContent =
+    n === 'EB-1042' ? 'On its way! Arriving December 12.' : 'No barrel found with that number.';
+});
+</script>
+</main>
+</body>
+</html>
