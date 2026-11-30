@@ -1,0 +1,9 @@
+{
+  "app": "Barrel Buddy",
+  "features": [
+    { "id": "track", "name": "Track my barrel", "who": "Families", "where": "/track", "phase": "now", "promise": "Families enter their tracking number and see where their barrel is." },
+    { "id": "pickup", "name": "Show a pickup code", "who": "Families", "where": "/pickup", "phase": "now", "promise": "Families see a code to collect their barrel at the depot." },
+    { "id": "private", "name": "Tracking stays private", "who": "Anyone", "where": "/track", "phase": "now", "promise": "Without a tracking number, nobody sees anyone's barrel." },
+    { "id": "chat", "name": "Message the depot", "who": "Families", "phase": "later", "promise": "Families can ask the depot a question." }
+  ]
+}
