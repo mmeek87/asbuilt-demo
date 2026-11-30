@@ -1,0 +1,16 @@
+{
+  "intent": "Without a tracking number, nobody sees anyone's barrel.",
+  "start": "track.html",
+  "execution": "interactive",
+  "criteria": [
+    {
+      "id": "nothing-shown",
+      "kind": "text",
+      "value": "In transit",
+      "match": "contains",
+      "occurrence": "none",
+      "expected": "Before a tracking number is entered, no barrel's status is shown."
+    }
+  ],
+  "actionsApproved": true
+}

@@ -1,0 +1,26 @@
+{
+  "intent": "Families enter their tracking number and see where their barrel is.",
+  "start": "track.html",
+  "execution": "interactive",
+  "actionsApproved": true,
+  "journey": true,
+  "criteria": [
+    {
+      "id": "heading",
+      "kind": "heading",
+      "value": "Track my barrel",
+      "expected": "The tracking page opens."
+    },
+    {
+      "id": "status",
+      "kind": "text",
+      "value": "In transit",
+      "match": "contains",
+      "expected": "After entering tracking number EB-1042 and pressing Track, the page says the barrel is in transit.",
+      "actions": [
+        { "type": "fill", "name": "Tracking number", "value": "EB-1042" },
+        { "type": "click", "name": "Track", "value": "" }
+      ]
+    }
+  ]
+}
